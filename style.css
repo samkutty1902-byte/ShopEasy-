@@ -1,0 +1,50 @@
+#navbar{
+            text-align: right;
+            background: #3d5577;
+            padding: 5px;
+        }
+        #navbar a {
+            display: inline-block;
+            color: rgb(254, 253, 253);
+            text-decoration: none;
+            background:#3d5577;;
+            padding: 10px;
+            margin: 3px;
+            border-radius: 50px;
+            transition: background 0.2s;
+        }
+        #navbar a:hover{
+            background-color: rgb(255, 254, 254);
+            border-radius: 50px;
+            color: black;
+             
+        }
+        .hero{
+            background: url(images/download.jpeg) center/cover no-repeat;
+            color: white;
+            text-align: center;
+            padding: 80px 20px;
+            font-size: 2rem;
+            font-weight: bold;
+        }
+        .product{
+            display: inline-block;
+            text-align: center;
+            padding: 50px;
+            margin-top: 30px;
+        }
+        .end{
+            text-align: center;
+            background: #3d5577;
+            padding: px;
+        }
+        .product{
+            transition: 0.5s ease;
+            cursor: pointer;
+        }
+        .products:hover > :not(:hover){
+            opacity:0.3;
+        }
+        .product{
+            transform: scale(1.1);
+        }
